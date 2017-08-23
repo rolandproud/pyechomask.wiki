@@ -1,4 +1,6 @@
 # pyechomask  
 ## A python package that creates and manipulates noise and signal masks using echosounder data
 
-![example mask](https://github.com/rolandproud/pyechomask/blob/master/plots/flagged%20SSLs.png)
+![example mask](https://github.com/rolandproud/pyechomask/blob/master/plots/flagged%20SSLs.png)  
+
+In the above example (underlying data recorded by a EK60 echosounder operating at 18 kHz), sound scattering layers (biological layers formed of mid-trophic level species such as zooplankton and small fish) are first identified (top plot), following Proud et al. (2015) and then individually masked ready for further analysis (e.g. using pyechometrics).
